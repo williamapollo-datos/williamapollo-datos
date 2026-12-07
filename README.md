@@ -1,16 +1,15 @@
-## Hi there 👋
+### Hi there, I'm William Apollo.
 
-<!--
-**williamapollo-datos/williamapollo-datos** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I am a **Data Analyst** based in Portugal, passionate about turning raw data into clear, actionable business insights.
 
-Here are some ideas to get you started:
+🛠️ **Core Tools & Skills:**
+- **Databases & Querying:** SQL
+- **Data Visualization & BI:** Power BI, Excel
+- **Programming & Analysis:** Python (Pandas, NumPy)
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+📂 **Portfolio & Projects:**
+I am currently building end-to-end data analysis projects and interactive dashboards.
+
+📫 **How to reach me:**
+- Email: [williamaposantana@gmail.com]
+ 
